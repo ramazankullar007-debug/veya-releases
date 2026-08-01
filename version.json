@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "notes": "Первое живое обновление VeYa 🎉",
-  "apkUrl": "https://github.com/ramazankullar007-debug/veya-releases/releases/download/v1.1/app-release.apk"
+  "versionCode": 4,
+  "versionName": "1.3",
+  "notes": "Что нового в 1.3:\n\n🌗 Светлая тема с переключателем день/ночь\n📸 До 10 фото в одном сообщении и в постах\n✅ Галочки верификации\n✏️ Редактирование постов\n⚡ Ускоренная загрузка медиа и улучшения безопасности",
+  "apkUrl": "https://github.com/ramazankullar007-debug/veya-releases/releases/download/v1.3/app-release.apk"
 }
